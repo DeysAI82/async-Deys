@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DeysAI\\source\\repos\\20.09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A71C12BF-74A5-4287-9131-4CC7A939C005}|20.09\\20.09.csproj|c:\\users\\deysai\\source\\repos\\20.09\\20.09\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A71C12BF-74A5-4287-9131-4CC7A939C005}|20.09\\20.09.csproj|solutionrelative:20.09\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A71C12BF-74A5-4287-9131-4CC7A939C005}|20.09\\20.09.csproj|c:\\users\\deysai\\source\\repos\\20.09\\20.09\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A71C12BF-74A5-4287-9131-4CC7A939C005}|20.09\\20.09.csproj|solutionrelative:20.09\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\DeysAI\\source\\repos\\20.09\\20.09\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "20.09\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\DeysAI\\source\\repos\\20.09\\20.09\\MainWindow.xaml",
+              "RelativeToolTip": "20.09\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-20T02:04:14.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\DeysAI\\source\\repos\\20.09\\20.09\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "20.09\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\DeysAI\\source\\repos\\20.09\\20.09\\MainWindow.xaml.cs",
+              "RelativeToolTip": "20.09\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIAwwBoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T02:04:10.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
